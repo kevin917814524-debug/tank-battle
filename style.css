@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1a1a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    overflow: hidden;
+}
+
+#game-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hud {
+    width: 624px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: #16213e;
+    border-radius: 8px 8px 0 0;
+    color: #e2e8f0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#hud span {
+    color: #e94560;
+}
+
+canvas {
+    display: block;
+    border-left: 3px solid #16213e;
+    border-right: 3px solid #16213e;
+    border-bottom: 3px solid #16213e;
+}
+
+.overlay {
+    position: absolute;
+    top: 52px;
+    left: 0;
+    width: 624px;
+    height: 624px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(15, 23, 42, 0.92);
+    z-index: 10;
+}
+
+.hidden {
+    display: none;
+}
+
+.overlay h1 {
+    font-size: 48px;
+    color: #e94560;
+    margin-bottom: 10px;
+    text-shadow: 0 0 20px rgba(233, 69, 96, 0.5);
+}
+
+.overlay p {
+    color: #94a3b8;
+    font-size: 16px;
+    margin-bottom: 8px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.overlay .final-score {
+    color: #fbbf24;
+    font-size: 28px;
+    margin: 10px 0 20px;
+}
+
+.overlay button {
+    padding: 14px 48px;
+    font-size: 20px;
+    background: #e94560;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s, transform 0.1s;
+    margin-top: 10px;
+}
+
+.overlay button:hover {
+    background: #f43f5e;
+    transform: scale(1.05);
+}
